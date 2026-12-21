@@ -2,6 +2,7 @@
     "name": "TEgor1212/my-php-app",
     "description": "PHP CI pipeline demo for imfua assignment",
     "type": "project",
+    "license": "MIT",
     "require-dev": {
         "phpunit/phpunit": "^11.4"
     },
